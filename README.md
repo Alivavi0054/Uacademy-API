@@ -1,4 +1,4 @@
-# Uacademy — Online Learning Platform API
+# Uacademy API — Online Learning Platform Backend
 
 ![Uacademy](docs/banner.png)
 
